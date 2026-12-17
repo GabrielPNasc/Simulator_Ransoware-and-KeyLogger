@@ -1,0 +1,5 @@
+
+    Seus arquivos foram criptografados!
+    Para descriptografá-los, você precisa da chave de descriptografia.
+    Mande um bitcoin para ******************, para recuperar os dados.
+    
