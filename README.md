@@ -26,19 +26,7 @@ Compreender, na prática, o funcionamento básico de duas ameaças digitais comu
   2. Exibir uma mensagem de "resgate" simulada
   3. Descriptografar os arquivos de volta ao estado original, usando a mesma chave
 
-### Criptografia dos arquivos
 
-![Arquivos antes da criptografia](images/01-arquivos-teste.png)
-
-![Script criptografando os arquivos](images/02-ransomware-encrypt.png)
-
-![Mensagem de resgate exibida](images/03-mensagem-resgate.png)
-
-### Descriptografia dos arquivos
-
-![Script descriptografando os arquivos](images/04-ransomware-decrypt.png)
-
-![Arquivos restaurados](images/05-arquivos-restaurados.png)
 
 ### Como esse ataque funciona na vida real
 
@@ -52,17 +40,13 @@ Ransomwares reais utilizam criptografia forte (geralmente assimétrica ou híbri
 - Ajustes para tornar o processo menos perceptível ao usuário (execução em segundo plano, sem janela visível)
 - **Sem envio remoto dos dados** — por decisão de escopo deste projeto, a etapa de exfiltração (ex: envio por e-mail via `smtplib`) não foi implementada; o foco ficou na técnica de captura e armazenamento local
 
-### Captura das teclas
 
-![Keylogger em execução](images/06-keylogger-rodando.png)
-
-![Conteúdo capturado no .txt](images/07-keylogger-output.png)
 
 ### Tornando o processo mais furtivo
 
 O script foi ajustado para rodar em segundo plano, sem abrir uma janela de console visível ao usuário, dificultando a percepção de que o processo está ativo.
 
-![Execução furtiva](images/08-keylogger-furtivo.png)
+
 
 ### Como esse ataque funciona na vida real
 
